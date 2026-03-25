@@ -1,0 +1,128 @@
+@import url('https://fonts.googleapis.com/css2?family=Lora:wght@400;600;700&family=Open+Sans:wght@400;500;600&display=swap');
+
+body {
+  background-color: #eef3f8;
+  color: #2b3440;
+  font-family: "Open Sans", sans-serif;
+  font-size: 17px;
+  line-height: 1.8;
+  margin: 0;
+  padding: 50px 20px;
+  text-align: center;
+}
+
+img {
+  width: 190px;
+  height: 190px;
+  object-fit: cover;
+  border-radius: 50%;
+  border: 5px solid white;
+  box-shadow: 0 10px 24px rgba(0, 0, 0, 0.14);
+  margin: 24px 0;
+}
+
+h1, h2, h3 {
+  font-family: "Lora", serif;
+  color: #1c2733;
+  line-height: 1.3;
+  letter-spacing: 0.4px;
+  margin-bottom: 14px;
+}
+
+h1 {
+  font-size: 38px;
+  margin-top: 0;
+}
+
+h2 {
+  font-size: 25px;
+  margin-top: 28px;
+}
+
+h3 {
+  font-size: 19px;
+}
+
+p {
+  max-width: 700px;
+  margin: 0 auto 22px auto;
+}
+
+a {
+  color: #4f46e5;
+  text-decoration: none;
+  font-weight: 600;
+  transition: color 0.3s ease, opacity 0.3s ease;
+}
+
+a:hover {
+  color: #7c3aed;
+  opacity: 0.9;
+}
+
+ul {
+  list-style: none;
+  padding: 0;
+  margin-top: 22px;
+}
+
+ul li {
+  display: inline-block;
+  margin: 0 14px;
+}
+
+ul li a {
+  font-size: 30px;
+  color: #4f46e5;
+}
+
+ul li a:hover {
+  color: #111827;
+}
+
+.card-white {
+  background-color: white;
+  padding: 42px;
+  box-shadow: 0px 14px 34px rgba(15, 23, 42, 0.10);
+  border-radius: 14px;
+  margin: 24px 0px;
+}
+
+.btn-blue {
+  background-color: #4f46e5;
+  color: white;
+  padding: 12px 18px;
+  border-radius: 8px;
+}
+
+.btn-blue:hover {
+  background-color: #312e81;
+  color: white;
+}
+
+#introduction p {
+  margin-bottom: 32px;
+}
+
+.container {
+  width: 1100px;
+  margin: 50px auto;
+}
+
+@media (max-width: 960px) {
+  .container {
+    width: 700px;
+  }
+}
+
+@media (max-width: 720px) {
+  .container {
+    width: 500px;
+  }
+}
+
+@media (max-width: 540px) {
+  .container {
+    width: 300px;
+  }
+}
